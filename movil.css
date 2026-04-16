@@ -1,0 +1,10 @@
+@media (max-width: 480px) {
+    .galeria{
+    display: grid;
+    grid-template-areas:"foto1 foto1"
+    "foto1 foto1"
+    "foto2 foto3"
+    "foto4 foto5"
+    "foto6 foto7" ;
+}
+}
